@@ -1,0 +1,124 @@
+
+.login-page {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background: #020611;
+  font-family: 'Inter', sans-serif;
+}
+
+.login-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: none;
+  transform: scale(1);
+}
+.login-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: transparent;
+}
+.login-card {
+  width: 100%;
+  max-width: 410px;
+  padding: 42px 35px;
+  text-align: center;
+  background: rgba(15, 25, 45, 0.35);
+  border: 1px solid rgba(180, 220, 255, 0.3);
+  border-radius: 18px;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.login-card h1 {
+  margin: 0;
+  color: #48c8ff;
+  font-size: 34px;
+  letter-spacing: 4px;
+  font-weight: 800;
+  text-shadow: 0 0 20px rgba(0, 170, 255, 0.5);
+}
+
+.login-card > p {
+  color: #9eb8d5;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin: 12px 0 32px;
+}
+
+.login-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.login-card input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  color: white;
+  background: rgba(12, 29, 54, 0.9);
+  border: 1px solid rgba(85, 165, 255, 0.3);
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-card input:focus {
+  border-color: #35baff;
+  box-shadow: 0 0 12px rgba(53, 186, 255, 0.2);
+}
+
+.login-card input::placeholder {
+  color: #8299b5;
+}
+
+.login-card form button {
+  padding: 15px;
+  color: #00101f;
+  background: linear-gradient(90deg, #32baff, #647cff);
+  border: none;
+  border-radius: 8px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  cursor: pointer;
+}
+
+.login-card form button:hover {
+  box-shadow: 0 0 22px rgba(50, 186, 255, 0.5);
+}
+
+.login-error {
+  color: #ff6b75;
+  font-size: 13px;
+  margin: 0;
+}
+
+.sound-button {
+  margin-top: 22px;
+  padding: 9px 15px;
+  color: #a9dfff;
+  background: transparent;
+  border: 1px solid rgba(85, 165, 255, 0.35);
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: 32px 22px;
+  }
+
+  .login-card h1 {
+    font-size: 27px;
+  }
+}
