@@ -909,7 +909,7 @@ function PredictionsPage({ uploadedData, uploadedColumns }) {
       }
 
       const response = await fetch(
-        'http://127.0.0.1:5000/api/ml/predict',
+        'https://itzash1.pythonanywhere.com/api/ml/predict'
         {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
