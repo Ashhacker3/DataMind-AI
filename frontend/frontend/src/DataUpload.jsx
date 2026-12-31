@@ -264,7 +264,7 @@ setSelectedMetric('');
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:5000/api/ai/analyze',
+        'https://itzash1.pythonanywhere.com/api/ai/analyze',
         {
           method: 'POST',
           headers: {
